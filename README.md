@@ -10,37 +10,33 @@
 
 </div>
 
-<img src="assets/h-about.svg" alt="Who I am" width="100%">
+<a href="https://hash123shaikh.github.io/contact/"><img src="assets/glance.svg" alt="Currently: Data Scientist at QIRAIL, Christian Medical College Vellore. Research focus: imaging AI that holds up at the next hospital. Next step: seeking a PhD in medical imaging AI." width="100%"></a>
 
-I am a data scientist at the **Quantitative Imaging Research and AI Lab ([QIRAIL](https://qirail.cmcvellore.edu.in/))**, Christian Medical College Vellore. I build imaging models for cancer, and then I test whether they hold up on new patients, new scanners and new hospitals.
+<img src="assets/h-about.svg" alt="About me" width="100%">
 
-- 🎓 **Computer scientist by training:** B.Tech (AKTU) and M.Tech (Aligarh Muslim University) in Computer Science and Engineering
-- 🩻 **Medical imaging researcher by choice:** radiomics, tumour segmentation and graph neural networks for head and neck cancer
-- 🔍 **Builder who also tests:** I reproduce, ablate and externally validate models, including published ones
-- 🧑‍🏫 **Organiser:** three hands-on workshops on radiomics and auto-segmentation at CMC Vellore
-- 🎯 **Looking for:** a PhD in medical imaging AI (foundation models, multimodal learning, explainable and reproducible AI)
+I came to medical imaging through computer science. After a B.Tech at AKTU Lucknow (honours, top 1% of my class) and an M.Tech at Aligarh Muslim University, where I built my first cancer model with Prof. Rashid Ali, I joined the **Quantitative Imaging Research and AI Lab ([QIRAIL](https://qirail.cmcvellore.edu.in/))** at Christian Medical College Vellore in 2024.
 
-<img src="assets/h-selected.svg" alt="Selected work" width="100%">
+My work covers the whole path from scanner to prediction: the data pipeline for a 1,400+ patient prospective imaging study, CT segmentation, radiomics signatures and graph neural networks for head and neck cancer.
 
-| Project | What it shows | Code |
-|---|---|---|
-| **Graph neural networks for head and neck cancer** · sole author, submitted to *Arabian Journal for Science and Engineering* | External AUC **0.85–0.87** for distant metastasis on 137 patients; the gain came from including the nodal tumour, not from the graph | [Radiomics_Graph_Attention_Network_HNC](https://github.com/hash123shaikh/Radiomics_Graph_Attention_Network_HNC) |
-| **Reproducing published CNN prognosis models** · first author, under submission at *Scientific Reports* · second prize, 16th Research Day | Released weights matched within **0.01 AUC**, but retrained models drifted, and the best metastasis AUC fell from 0.86 to 0.74 on 102 Indian patients | [reproducibility-hnc-cnn](https://github.com/hash123shaikh/reproducibility-hnc-cnn) |
-| **Radiomics-clinical signature for recurrence** · ESTRO 2026 digital poster highlight | Hold-out AUC **0.82** (95% CI 0.66–0.94) in 176 prospectively collected patients | – |
-| **MGAttCNNMD: multimodal survival prediction** · M.Tech thesis | **91.2%** accuracy on METABRIC from clinical, copy-number and gene-expression data | [Master-Thesis](https://github.com/hash123shaikh/Master-Thesis) |
+One result changed how I think. When I reproduced a published deep learning study, its released weights matched the paper, but retrained models drifted and accuracy dropped on our own patients. A model can look excellent in one dataset and still fail at the next hospital, so I now treat external validation, ablation and open code as part of the work. That is what I want my PhD to be about.
 
-<img src="assets/h-how.svg" alt="How I work" width="100%">
+<img src="assets/h-selected.svg" alt="Research themes" width="100%">
 
-**1. Start from the clinic** → **2. Get the data right** → **3. Build the model** → **4. Try to break it** → **5. Share it**
+<img src="assets/themes.svg" alt="Research themes: reproducing published models; graph neural networks on whole-tumour radiomics; data pipelines and segmentation; what I want to work on next." width="100%">
 
-> *"The first principle is that you must not fool yourself, and you are the easiest person to fool."*
-> — Richard P. Feynman, *Cargo Cult Science*, 1974
-
-<img src="assets/h-believe.svg" alt="Mission and vision" width="100%">
-
-| 🎯 Mission | 🌍 Vision |
+| Repository | What it is |
 |---|---|
-| To build medical imaging models that are tested before they are trusted: validated on new hospitals, reproducible by others, and clear about what drives each prediction. | A future where a patient in Vellore benefits from imaging AI as reliable as anywhere in the world, because it was built and checked to work for both. |
+| [**Radiomics_Graph_Attention_Network_HNC**](https://github.com/hash123shaikh/Radiomics_Graph_Attention_Network_HNC) | Graph neural networks on primary and nodal tumour radiomics, with a one-command pipeline that reproduces every table and figure |
+| [**reproducibility-hnc-cnn**](https://github.com/hash123shaikh/reproducibility-hnc-cnn) | Independent reproduction and external validation of published CNN prognosis models, with logs and results |
+| [**Master-Thesis**](https://github.com/hash123shaikh/Master-Thesis) | MGAttCNNMD: multimodal gated-attention CNNs for cancer survival, 91.2% accuracy on METABRIC |
+
+### 📰 News
+
+- **Nov 2026** · Submitted my graph neural network paper to the *Arabian Journal for Science and Engineering*
+- **Oct 2026** · 🥈 Second prize at the 16th Research Day, CMC Vellore, for our reproducibility study
+- **Sep 2026** · Organised the 3rd Workshop on Radiomics and Auto-Segmentation at CMC Vellore
+- **May 2026** · ⭐ Digital poster highlight at ESTRO 2026, Stockholm
+- **Mar 2026** · Segmentation preprint on [medRxiv](https://doi.org/10.64898/2026.03.12.26347996)
 
 <img src="assets/h-pubs.svg" alt="Publications" width="100%">
 
@@ -56,10 +52,11 @@ Bold: first or sole author. Full list on [Google Scholar](https://scholar.google
 
 <img src="assets/h-talks.svg" alt="Awards and talks" width="100%">
 
-- 🥈 **Second prize**, 16th Research Day, CMC Vellore, 2026
-- ⭐ **Digital poster highlight**, ESTRO 2026, Stockholm
-- 🥉 **Third prize, oral presentation**, 2nd National Symposium on Health Data and AI, CMC Vellore, 2025
-- 🎤 Talks at the 15th Research Day (2025) and AIHC 2025, NIT Calicut
+| 🥈 Second prize | ⭐ Digital poster highlight | 🥉 Third prize, oral | 🎓 Honours degree |
+|---|---|---|---|
+| 16th Research Day, CMC Vellore, 2026 | ESTRO 2026, Stockholm | National Symposium on Health Data and AI, 2025 | B.Tech, top 1% of 128 students |
+
+Talks at the 15th Research Day, CMC Vellore (2025) and AIHC 2025, NIT Calicut. Organiser of three Workshops on Radiomics and Auto-Segmentation for clinicians, physicists and researchers.
 
 <img src="assets/h-tools.svg" alt="Toolbox" width="100%">
 
@@ -78,8 +75,6 @@ Bold: first or sole author. Full list on [Google Scholar](https://scholar.google
 
 <img src="assets/h-talk.svg" alt="Let's talk" width="100%">
 
-Research, PhD positions or collaborations: [hasanshaikh3198@gmail.com](mailto:hasanshaikh3198@gmail.com) · [hash123shaikh.github.io](https://hash123shaikh.github.io/)
-
-> *"All models are wrong, but some are useful."* — George E. P. Box
+Looking for a PhD position in medical imaging AI. Research, PhD opportunities or collaborations: [hasanshaikh3198@gmail.com](mailto:hasanshaikh3198@gmail.com) · [hash123shaikh.github.io](https://hash123shaikh.github.io/)
 
 <img src="assets/footer.svg" alt="Making medical imaging AI trustworthy, one model at a time." width="100%">

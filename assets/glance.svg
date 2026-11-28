@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Currently: Data Scientist at QIRAIL, CMC Vellore. Research focus: imaging AI that holds up at the next hospital. Next step: seeking a PhD in medical imaging AI.">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<g transform="translate(0 0)">
+<rect width="384" height="250" rx="16" fill="#DDE9FB"/>
+<rect width="384" height="6" rx="3" fill="#1B4F9C"/>
+<text x="22" y="40" font-size="13" font-weight="700" letter-spacing="1.6" fill="#1B4F9C">CURRENTLY</text>
+<text x="22" y="68" font-size="19" font-weight="700" fill="#16222C">Data Scientist, QIRAIL</text>
+<text x="22" y="99" font-size="15" fill="#3E4D58">Quantitative Imaging Research and AI Lab,</text>
+<text x="22" y="121" font-size="15" fill="#3E4D58">Christian Medical College Vellore, India</text>
+</g>
+<g transform="translate(408 0)">
+<rect width="384" height="250" rx="16" fill="#D6F1EC"/>
+<rect width="384" height="6" rx="3" fill="#0F766E"/>
+<text x="22" y="40" font-size="13" font-weight="700" letter-spacing="1.6" fill="#0F766E">RESEARCH FOCUS</text>
+<text x="22" y="68" font-size="19" font-weight="700" fill="#16222C">Imaging AI that holds up</text>
+<text x="22" y="93" font-size="19" font-weight="700" fill="#16222C">at the next hospital</text>
+<rect x="22" y="126" width="140" height="26" rx="13" fill="#FFFFFF" opacity=".85"/>
+<text x="92" y="144" font-size="13" text-anchor="middle" fill="#16222C">Foundation models</text>
+<rect x="170.2" y="126" width="155" height="26" rx="13" fill="#FFFFFF" opacity=".85"/>
+<text x="248" y="144" font-size="13" text-anchor="middle" fill="#16222C">Multimodal learning</text>
+<rect x="22" y="160" width="117" height="26" rx="13" fill="#FFFFFF" opacity=".85"/>
+<text x="81" y="178" font-size="13" text-anchor="middle" fill="#16222C">Explainable AI</text>
+<rect x="147.39999999999998" y="160" width="125" height="26" rx="13" fill="#FFFFFF" opacity=".85"/>
+<text x="210" y="178" font-size="13" text-anchor="middle" fill="#16222C">Reproducibility</text>
+</g>
+<g transform="translate(816 0)">
+<rect width="384" height="250" rx="16" fill="#FBE0E2"/>
+<rect width="384" height="6" rx="3" fill="#B3262E"/>
+<text x="22" y="40" font-size="13" font-weight="700" letter-spacing="1.6" fill="#B3262E">NEXT STEP</text>
+<text x="22" y="68" font-size="19" font-weight="700" fill="#16222C">Seeking a PhD in</text>
+<text x="22" y="93" font-size="19" font-weight="700" fill="#16222C">medical imaging AI</text>
+<text x="22" y="124" font-size="15" fill="#3E4D58">Medical image analysis, AI for oncology</text>
+<text x="22" y="146" font-size="15" fill="#3E4D58">and trustworthy clinical AI</text>
+<rect x="22" y="192" width="150" height="36" rx="9" fill="#B3262E"/>
+<text x="97" y="215" font-size="15" font-weight="700" text-anchor="middle" fill="#FFFFFF">Get in touch</text>
+</g>
+</svg>
