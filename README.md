@@ -17,7 +17,7 @@ I teach machines to read cancer scans, and then I check whether they are telling
 
 I am a data scientist in the **Quantitative Imaging Research and AI Lab ([QIRAIL](https://qirail.cmcvellore.edu.in/))**, Department of Radiation Oncology, **Christian Medical College, Vellore**, one of India's leading cancer centres. My work asks one question over and over: **before we treat, can we tell who is likely to relapse?**
 
-I built a radiomics signature that predicts head and neck cancer recurrence (AUC 0.82), a segmentation model that outlines tumours from CT alone, and the data pipelines behind a 2,000+ patient imaging study. Then I reproduced a published AI model with the authors' own code and showed that its headline numbers did not hold up. Building models and breaking them: both are the job.
+I built a radiomics signature that predicts head and neck cancer recurrence (AUC 0.82), graph neural networks that predict outcome from the primary and nodal tumour, a segmentation model that outlines tumours from CT alone, and the data pipelines behind a 1,400+ patient imaging study. Then I reproduced a published AI model: its released weights matched the paper, but retrained models drifted and its accuracy dropped on our patients. Building models and testing them: both are the job.
 
 <a href="mailto:hasanshaikh3198@gmail.com"><img src="assets/phd.svg" alt="I am looking for a PhD position in medical imaging and AI for oncology" width="100%"></a>
 
@@ -25,28 +25,30 @@ I built a radiomics signature that predicts head and neck cancer recurrence (AUC
 
 <img src="assets/pipeline.svg" alt="Five steps: scan, outline, measure, select, predict" width="100%">
 
-A planning CT goes in. A 3D nnU-Net outlines the tumour. PyRadiomics turns the outline into more than 1,000 numbers about shape, brightness and texture. Metaheuristic search keeps the few that are stable and useful. A model then estimates recurrence risk *before treatment*, with SHAP showing a clinician why.
+A planning CT goes in. A 3D nnU-Net outlines the tumour. PyRadiomics turns the outline into about a hundred numbers on shape, brightness and texture. Feature selection, including metaheuristic search, keeps the few that are stable and useful. A model then estimates recurrence risk *before treatment*.
 
 <img src="assets/h-focus.svg" alt="What I work on" width="100%">
 
-- **Radiomics-based outcome prediction** for head and neck cancer
-- **Automated tumour segmentation** with 3D CNNs and nnU-Net
-- **Adaptive radiotherapy** and treatment-planning automation
-- **Uncertainty quantification** in clinical AI
-- **Reproducibility and trustworthy AI**: CLAIM and TRIPOD+AI assessments
-- **Multimodal deep learning** across imaging, clinical and genomic data
+- **Generalisable medical imaging AI** across scanners, institutions and populations
+- **Foundation models and multimodal learning** for medical imaging
+- **Explainable and trustworthy clinical AI**
+- **Reproducibility and external validation**: CLAIM and TRIPOD+AI assessments
+- **Agentic AI** for reproducible imaging research
+- **Radiomics and graph neural networks** for outcome prediction in head and neck cancer
+- **CT-based tumour segmentation** with 3D CNNs and nnU-Net
 - **DICOM/PACS engineering** and clinical data pipelines (Orthanc, XNAT, AWS S3)
 
 <img src="assets/h-pubs.svg" alt="Publications" width="100%">
 
 | # | Work | Status |
 |---|---|---|
-| 1 | Anatomy-guided skip-connection recalibration for CT-based head and neck tumor auto-segmentation. *International Journal of Biomedical Imaging* | Under submission |
-| 2 | Can reproducibility be achieved? External validation of "reproducible" image-based prognostic models for head and neck cancer. *Scientific Reports* | Under submission |
-| 3 | Development and validation of a prospective radiomics-clinical signature for locoregional recurrence in locally advanced head and neck cancer. *ESTRO 2026, Stockholm* | **Poster highlight** ([abstract](https://hash123shaikh.github.io/files/ESTRO_Abstract_2026%20-%20Development%20of%20radiomics-clinical%20signature%20for%20LRR.pdf)) |
+| 1 | Graph neural networks on primary and nodal tumour radiomics for outcome prediction in head and neck cancer: a multicentre external validation study. *Arabian Journal for Science and Engineering* | Submitted ([code](https://github.com/hash123shaikh/Radiomics_Graph_Attention_Network_HNC)) |
+| 2 | Independent reproduction and external validation of image-based deep learning prognostic models for head and neck cancer. *Scientific Reports* | Under submission ([code](https://github.com/hash123shaikh/reproducibility-hnc-cnn)) |
+| 3 | Anatomy-guided skip-connection recalibration for CT-based head and neck tumor auto-segmentation. *International Journal of Biomedical Imaging* | Under submission |
 | 4 | Metaheuristic-driven machine learning pipelines for radiomics-based prediction of locoregional recurrence in head and neck cancer. *AIHC, Springer LNEE, 2025* | Accepted ([PDF](https://hash123shaikh.github.io/files/HNC_AIHC2025_NIT_Calicut%20-%20Metaheuristic_Radiomics.pdf)) |
-| 5 | Automated segmentation of head and neck cancer from CT images using 3D convolutional neural networks. *medRxiv, 2026* | [Preprint](https://doi.org/10.64898/2026.03.12.26347996) |
-| 6 | Cancer survival prediction using artificial intelligence: current status and future prospects. *Data Science in the Medical Field, Elsevier, 2024* | [Book chapter](https://doi.org/10.1016/B978-0-443-24028-7.00016-7) |
+| 5 | Development & validation of a prospective radiomics-clinical signature for locoregional recurrence in locally advanced head and neck cancer. *Radiotherapy and Oncology* 218 (Suppl.), ESTRO 2026, Stockholm | **Digital poster highlight** ([DOI](https://doi.org/10.1016/S0167-8140(26)01979-1)) |
+| 6 | Automated segmentation of head and neck cancer from CT images using 3D convolutional neural networks. *medRxiv, 2026* | [Preprint](https://doi.org/10.64898/2026.03.12.26347996) |
+| 7 | Cancer survival prediction using artificial intelligence: current status and future prospects. *Data Science in the Medical Field, Elsevier, 2025* | [Book chapter](https://doi.org/10.1016/B978-0-443-24028-7.00016-7) |
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=9jjwZ8cAAAAJ) and [ORCID](https://orcid.org/0009-0009-3806-613X).
 
@@ -56,7 +58,8 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=9jjwZ8cA
 2. **Oral, third prize**, 2nd National Symposium on Health Data and AI, CMC Vellore, March 2025: *Automated segmentation of head and neck cancer from CT images using 3D nnU-Net.*
 3. **Talk**, 15th Research Day, CMC Vellore, October 2025: *Before we treat, can we tell? A locoregional recurrence signature in head and neck cancer.* ([slides](https://hash123shaikh.github.io/files/15th%20Research%20Day%20Talk%20%40%20CMCV%20-%20Hasan%20Shaikh.pdf))
 4. **Paper**, AIHC 2025, NIT Calicut, December 2025: *Metaheuristic-driven radiomics for recurrence prediction.*
-5. **Poster highlight**, ESTRO 2026, Stockholm, Sweden.
+5. **Digital poster highlight**, ESTRO 2026, Stockholm, Sweden, May 2026.
+6. **Talk, second prize**, 16th Research Day, CMC Vellore, 2026: *Can reproducibility be achieved? External validation of image-based prognostic models for head and neck cancer.*
 
 <img src="assets/h-community.svg" alt="Building the community" width="100%">
 
@@ -74,6 +77,8 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=9jjwZ8cA
 ![PyRadiomics](https://img.shields.io/badge/PyRadiomics-FF6F00?style=flat-square&logo=python&logoColor=white)
 ![nnU-Net](https://img.shields.io/badge/nnU--Net-blueviolet?style=flat-square)
 ![MedSAM](https://img.shields.io/badge/MedSAM-9cf?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![PyG](https://img.shields.io/badge/PyTorch_Geometric-3C2179?style=flat-square)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -82,7 +87,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=9jjwZ8cA
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **Imaging:** 3D Slicer · ITK-SNAP · Orthanc PACS · XNAT · DICOM · NIfTI  
-**ML:** TensorFlow · Keras · scikit-learn · PyRadiomics · nnU-Net · SHAP  
+**ML:** PyTorch · PyTorch Geometric · TensorFlow · Keras · scikit-learn · PyRadiomics · nnU-Net  
 **Methods:** radiomics · metaheuristic optimisation · graph neural networks  
 **Infra:** Docker · GitHub · PostgreSQL · AWS S3 · Bash
 

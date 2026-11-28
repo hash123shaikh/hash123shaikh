@@ -7,6 +7,6 @@
 <g clip-path="url(#rc)"><rect width="1200" height="150" fill="url(#bg)"/><rect width="1200" height="150" fill="url(#dots)"/><rect x="3" y="3" width="1194" height="144" rx="18" fill="none" stroke="#F0343F" stroke-width="3"><animate attributeName="stroke-opacity" values="1;.35;1" dur="2.6s" repeatCount="indefinite"/></rect>
 <circle cx="70" cy="75" r="9" fill="#F0343F"><animate attributeName="r" values="9;14;9" dur="2.6s" repeatCount="indefinite"/></circle>
 <text x="110" y="62" font-size="30" font-weight="800" fill="#fff">I am looking for a PhD position.</text>
-<text x="110" y="96" font-size="19" fill="#EAF2F8">Medical imaging and AI for oncology: radiomics, tumour segmentation, adaptive radiotherapy,</text>
-<text x="110" y="122" font-size="19" fill="#EAF2F8">uncertainty quantification, toxicity and follow-up modelling.</text>
+<text x="110" y="96" font-size="19" fill="#EAF2F8">Medical imaging AI: foundation models, multimodal learning, explainable and reproducible AI,</text>
+<text x="110" y="122" font-size="19" fill="#EAF2F8">and agentic AI for external validation.</text>
 <text x="1160" y="130" text-anchor="end" font-size="17" font-weight="700" fill="#FF9AA0">hasanshaikh3198@gmail.com</text></g></svg>
