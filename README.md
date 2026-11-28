@@ -12,7 +12,7 @@
 
 <a href="https://hash123shaikh.github.io/contact/"><img src="assets/glance.svg" alt="Currently: Data Scientist at QIRAIL, Christian Medical College Vellore. Research focus: imaging AI that holds up at the next hospital. Next step: seeking a PhD in medical imaging AI." width="100%"></a>
 
-<img src="assets/h-about.svg" alt="About me" width="100%">
+<img src="assets/h-aboutme.svg" alt="About me" width="100%">
 
 I came to medical imaging through computer science. After a B.Tech at AKTU Lucknow (honours, top 1% of my class) and an M.Tech at Aligarh Muslim University, where I built my first cancer model with Prof. Rashid Ali, I joined the **Quantitative Imaging Research and AI Lab ([QIRAIL](https://qirail.cmcvellore.edu.in/))** at Christian Medical College Vellore in 2024.
 
@@ -20,7 +20,7 @@ My work covers the whole path from scanner to prediction: the data pipeline for 
 
 One result changed how I think. When I reproduced a published deep learning study, its released weights matched the paper, but retrained models drifted and accuracy dropped on our own patients. A model can look excellent in one dataset and still fail at the next hospital, so I now treat external validation, ablation and open code as part of the work. That is what I want my PhD to be about.
 
-<img src="assets/h-selected.svg" alt="Research themes" width="100%">
+<img src="assets/h-themes.svg" alt="Research themes" width="100%">
 
 <img src="assets/themes.svg" alt="Research themes: reproducing published models; graph neural networks on whole-tumour radiomics; data pipelines and segmentation; what I want to work on next." width="100%">
 
