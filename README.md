@@ -102,4 +102,4 @@ I like talking with researchers, clinicians, engineers and anyone curious about 
 
 📍 Vellore, Tamil Nadu, India · ✉️ [hasanshaikh3198@gmail.com](mailto:hasanshaikh3198@gmail.com) · 🌐 [hash123shaikh.github.io](https://hash123shaikh.github.io/)
 
-<img src="assets/footer.svg" alt="Making radiotherapy smarter, one pipeline at a time." width="100%">
+<img src="assets/footer.svg" alt="Making medical imaging AI trustworthy, one model at a time." width="100%">
